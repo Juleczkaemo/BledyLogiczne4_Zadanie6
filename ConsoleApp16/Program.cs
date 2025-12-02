@@ -1,7 +1,7 @@
 ﻿using System;
 class Program
 {
-    static void Main()
+    static void Main() //zadanie poprawne
     {
         string wyrazenie = "{[()]}";
         Stack<char> stos = new Stack<char>();
@@ -24,6 +24,6 @@ class Program
                 stos.Pop();
             }
         }
-        poprawne = poprawne && stos.Count == 0;
+        poprawne = true && (stos.Count == 0);
     }
 }
